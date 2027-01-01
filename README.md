@@ -29,6 +29,7 @@ I'm a developer from **Bengaluru, India**, working worldwide. My work sits at th
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[sitelens-audit](https://github.com/Sanjay-Hiweb/sitelens-audit)** | Audit any website in seconds — 14 SEO, speed, mobile & content checks with a scored report and fix recommendations | TypeScript · Node.js · CLI |
 | **[intall](https://github.com/Sanjay-Hiweb/intall)** | 3D residential design generator — parametric floor plans, interactive 2D/3D views, cost estimation, building-code compliance | JavaScript · Three.js · Node.js |
 | **[audit](https://github.com/Sanjay-Hiweb/audit)** | Countly — multi-tenant retail stock audit & inventory reconciliation platform | TypeScript · React · Cloudflare D1 |
 | **[cashsight](https://github.com/Sanjay-Hiweb/cashsight)** | SaaS MVP for SMB cash-flow forecasting in India | Python · Prophet · Streamlit |
