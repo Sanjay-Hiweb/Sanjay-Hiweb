@@ -8,54 +8,49 @@
 
 [![Website](https://img.shields.io/badge/Website-axonworks.in.net-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axonworks.in.net/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sanjaybrox-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjaybrox/)
-[![X](https://img.shields.io/badge/X-@xsanxu-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xsanxu)
-[![Kaggle](https://img.shields.io/badge/Kaggle-xsanxu-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xsanxu)
+[![npm](https://img.shields.io/badge/npm-agentshield--scan-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/agentshield-scan)
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## About me
 
-I'm a developer from **Bengaluru, India**, working worldwide. My work sits at the intersection of **product engineering, AI automation and open source**:
+I'm a developer from **Bengaluru, India**, working worldwide. My work sits at the intersection of **product engineering, AI tooling and open source** — building tools developers actually use, and shipping client websites that load fast and convert.
 
-- 🌱 **Open-source contributor** — selected for **Social Winter of Code Season 7**, currently exploring the [OLake](https://github.com/datazip-inc/olake-go) data-replication ecosystem
-- 🚀 **Founder @ [Axon](https://axonworks.in.net/)** — my digital studio for websites, AI agents and growth systems *(one part of what I do, not the whole story)*
-- 🤖 Building **AI agents & automation** — calling agents, workflow systems, CRM tooling
-- 📚 **Published author** — books live on Amazon KDP and Google Play Books
-- 🎯 2027 focus: real open-source contributions, production-grade projects, building in public
+## Dev Tools
 
-## 🛠️ Featured projects
+### ⭐ Featured: [agentshield](https://github.com/Sanjay-Hiweb/agentshield)
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[sitelens-audit](https://github.com/Sanjay-Hiweb/sitelens-audit)** | Audit any website in seconds — 14 SEO, speed, mobile & content checks with a scored report and fix recommendations | TypeScript · Node.js · CLI |
-| **[intall](https://github.com/Sanjay-Hiweb/intall)** | 3D residential design generator — parametric floor plans, interactive 2D/3D views, cost estimation, building-code compliance | JavaScript · Three.js · Node.js |
-| **[audit](https://github.com/Sanjay-Hiweb/audit)** | Countly — multi-tenant retail stock audit & inventory reconciliation platform | TypeScript · React · Cloudflare D1 |
-| **[cashsight](https://github.com/Sanjay-Hiweb/cashsight)** | SaaS MVP for SMB cash-flow forecasting in India | Python · Prophet · Streamlit |
-| **[Q-lifelock](https://github.com/Sanjay-Hiweb/Q-lifelock)** | Post-quantum cryptography migration & quantum-exposure platform (Q-Hack India 2026) | TypeScript |
+Offline preflight scanner that checks a repo before an AI coding agent touches it: secrets, prompt injection, MCP risks, dangerous scripts. 0–100 safety score. Published on npm as [`agentshield-scan`](https://www.npmjs.com/package/agentshield-scan).
 
-## 🌍 Open source
+| Project | What it does |
+|---|---|
+| [sitelens-audit](https://github.com/Sanjay-Hiweb/sitelens-audit) | Audit any website in seconds — SEO, speed, mobile and content checks with a scored report (TypeScript CLI). On npm as [`sitelens-audit`](https://www.npmjs.com/package/sitelens-audit). |
+| [skil-prime-](https://github.com/Sanjay-Hiweb/skil-prime-) | Prime yourself: offline-first Android app that forges elite skills through deliberate practice. |
 
-- **Social Winter of Code Season 7** — contributor, starting January 2027
-- Exploring **OLake** (open-source ELT: Postgres/MySQL/MongoDB/Kafka → Apache Iceberg/Parquet)
-- I believe in learning in public: issues, PRs and reviews over silent forks
+## Projects
 
-## 🧰 Tech stack
+| Project | What it does |
+|---|---|
+| [Q-lifelock](https://github.com/Sanjay-Hiweb/Q-lifelock) | Offline-first password vault for Android. Every entry is sealed with post-quantum cryptography (ML-KEM-768) — no account, no cloud, no server. |
+| [intall](https://github.com/Sanjay-Hiweb/intall) | Design your interior in 3D — interactive room planner with real-time 3D previews, paint colours, furniture and material costs. |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Client Work
 
-## 📫 Connect
+| Project | What it does |
+|---|---|
+| [icare](https://github.com/Sanjay-Hiweb/icare) | iCare Eye Vision Care — professional eye-care practice website in Gauribidanur, Karnataka: eye exams, cataract surgery, spectacle frames & lenses. |
+| [amoolya](https://github.com/Sanjay-Hiweb/amoolya) | Skincare brand website — single-page storefront (HTML/CSS/JS). |
 
-- 🌍 [axonworks.in.net](https://axonworks.in.net/) · 💼 [LinkedIn](https://www.linkedin.com/in/sanjaybrox/) · 🐦 [X @xsanxu](https://x.com/xsanxu) · 📸 [Instagram @sxanxu](https://www.instagram.com/sxanxu/)
+## Tech stack
 
-*Open to freelance projects, collaborations and open-source work.*
+**Languages:** TypeScript · JavaScript · Python · Kotlin · HTML/CSS
+
+**Focus:** AI tooling · Developer tools · Web performance · Security · Android
+
+## Connect
+
+- Website: [axonworks.in.net](https://axonworks.in.net/)
+- LinkedIn: [sanjaybrox](https://www.linkedin.com/in/sanjaybrox/)
+- npm: [agentshield-scan](https://www.npmjs.com/package/agentshield-scan)
