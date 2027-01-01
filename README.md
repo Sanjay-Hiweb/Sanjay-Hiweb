@@ -9,7 +9,7 @@
 [![Website](https://img.shields.io/badge/Website-axonworks.in.net-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://axonworks.in.net/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sanjaybrox-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjaybrox/)
 [![X](https://img.shields.io/badge/X-@xsanxu-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xsanxu)
-[![Kaggle](https://img.shields.io/badge/Kaggle-sanjaykumarl-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/sanjaykumarl)
+[![Kaggle](https://img.shields.io/badge/Kaggle-xsanxu-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xsanxu)
 
 </div>
 
